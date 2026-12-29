@@ -1,6 +1,6 @@
 ## Hello, I'm Ming
 
-- 🔭 I’m currently working at **Matador** as an *AI Engineering Intern*.
+- 🔭 I’ve interned in both corporate and academic environments.
 - 🌱 I’m studying at **McGill** in *Software Engineering, 3rd year*.
 - 🏠 I live in **Montreal, Canada**.
 - ⚡ Fun fact: I love meteorology.
